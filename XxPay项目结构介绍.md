@@ -1,5 +1,3 @@
-# XxPay项目结构介绍
-
 ## 1. 版本信息
 版本 |日期 |描述 |作者   
 ------- | ------- | ------- | -------
@@ -8,7 +6,10 @@ V1.0 |2017-08-11 |创建 |丁志伟
 ## 2. 项目结构
 
 - xxpay项目使用java语言开发，jdk版本为1.8（其他版本没有测试过），项目使用maven编译。
-- 项目计划使用种架构开发：（1）spring-cloud架构（2）spring-boot-dubbo架构（3）spring-mvc
+- 项目计划使用如下几种架构分别实现：
+（1）spring-cloud架构（已完成）
+（2）spring-boot-dubbo架构
+（3）spring-mvc
 
 ### 2.1 xxpay-master
 | 项目  | server-port | 描述
